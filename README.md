@@ -121,7 +121,7 @@ Repeat with a higher low-cut (`F_LO = 1.0`), vary the STA/LTA parameters, add an
 
 ## Authors
 
-[Author 1], [Author 2], [Author 3]. Universitas Negeri Surabaya (UNESA).
+Feriyana Ronnan, Fahmi Nafiandika Saputra, Rafli Akbar Maulana. Universitas Negeri Surabaya (UNESA).
 
 ## License
 
